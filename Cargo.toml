@@ -1,6 +1,17 @@
 [package]
-name = "ex"
+name = "low-level-assert-lab"
 version = "0.1.0"
 edition = "2024"
+autotests = false
+
+[workspace]
+members = ["tests/fixtures/no_panic"]
 
 [dependencies]
+
+[dev-dependencies]
+escargot = "0.5"
+
+[[test]]
+name = "index3_pack"
+path = "tests/index3_pack.rs"

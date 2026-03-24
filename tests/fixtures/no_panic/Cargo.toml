@@ -1,0 +1,9 @@
+[package]
+name = "no-panic-fixtures"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+low-level-assert-lab = { path = "../../.." }
+no-panic = "0.1"
